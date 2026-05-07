@@ -7,7 +7,7 @@ Behavior-first reflection, evidence-driven logging, and AI-guided pattern analys
 
 <p>
   <img src="https://img.shields.io/badge/Frontend-React%2019-111827?style=for-the-badge&logo=react&logoColor=61dafb" alt="React 19" />
-  <img src="https://img.shields.io/badge/Backend-Express%205-111827?style=for-the-badge&logo=express&logoColor=white" alt="Express 5" />
+  <img src="https://img.shields.io/badge/Backend-Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=83CD29" alt="Node.js" />
   <img src="https://img.shields.io/badge/Database-MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
   <img src="https://img.shields.io/badge/AI-Gemini-111827?style=for-the-badge&logo=google&logoColor=8ab4f8" alt="Gemini" />
 </p>
@@ -74,7 +74,7 @@ Shared route guards, an error boundary, toast notifications, modular page compon
 | Frontend | React 19, React Router DOM 7, Vite 8 |
 | Styling | Tailwind CSS, PostCSS, custom design tokens |
 | Icons | Lucide React |
-| Backend | Express 5, Node.js, CORS, dotenv |
+| Backend | Node.js, CORS, dotenv |
 | Database | MongoDB, Mongoose |
 | Authentication | JWT, bcryptjs |
 | AI Layer | Google Gemini API (`gemini-1.5-flash` by default) |
@@ -92,7 +92,7 @@ Shared route guards, an error boundary, toast notifications, modular page compon
 - Local auth persistence through a centralized API utility
 
 ### Backend
-- Express API split into routes, controllers, services, middleware, models, and utilities
+- Node.js backend split into routes, controllers, services, middleware, models, and utilities
 - Focused route groups for auth, logs, analysis, and users
 - MongoDB-backed persistence via Mongoose
 - AI analysis isolated behind a service layer for resilience and future extensibility
@@ -100,7 +100,7 @@ Shared route guards, an error boundary, toast notifications, modular page compon
 ### API Flow
 1. Frontend calls `apiRequest(...)`
 2. JWT is attached automatically when available
-3. Express routes dispatch to controllers
+3. Node.js routes dispatch to controllers
 4. Controllers read/write MongoDB documents
 5. Analysis requests assemble metrics and patterns
 6. Gemini or fallback logic returns structured insight payloads
