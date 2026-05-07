@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg-base text-text-primary antialiased;
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(115, 135, 255, 0.13), transparent 24%),
+      radial-gradient(circle at 88% 14%, rgba(125, 211, 200, 0.08), transparent 20%),
+      radial-gradient(circle at 50% 100%, rgba(255, 255, 255, 0.03), transparent 28%),
+      linear-gradient(180deg, #060913 0%, #0b1020 38%, #111827 100%);
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: rgba(125, 211, 200, 0.28);
+    color: #f8f4ec;
+  }
+
+  a,
+  button,
+  input {
+    @apply transition-all duration-300 ease-premium;
+  }
+
+  input::placeholder {
+    color: #686157;
+  }
+}
+
+@layer components {
+  .app-shell {
+    @apply min-h-screen bg-bg-base text-text-primary;
+  }
+
+  .page-shell {
+    @apply relative overflow-hidden;
+    isolation: isolate;
+  }
+
+  .content-shell {
+    @apply mx-auto w-full max-w-[1340px] px-6 md:px-10 xl:px-14;
+  }
+
+  .section-shell {
+    @apply content-shell py-20 md:py-24;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-luxe text-text-muted;
+  }
+
+  .panel-card {
+    @apply relative rounded-[30px] border border-white/5 bg-[linear-gradient(180deg,rgba(31,41,55,0.95),rgba(17,24,39,0.98))] shadow-panel;
+    box-shadow:
+      0 28px 80px rgba(3, 9, 21, 0.34),
+      inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+
+  .panel-preview {
+    @apply relative overflow-hidden rounded-[30px] border border-white/5 bg-[linear-gradient(180deg,rgba(31,41,55,0.95),rgba(17,24,39,0.98))] shadow-panel;
+    box-shadow:
+      0 28px 80px rgba(3, 9, 21, 0.34),
+      inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+
+  .glass-card {
+    @apply relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.035] shadow-[0_24px_70px_rgba(3,9,21,0.24)] backdrop-blur-sm;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-[#a9e7df]/30 bg-[#7dd3c8] px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_18px_45px_rgba(125,211,200,0.18)] hover:-translate-y-0.5 hover:shadow-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a9e7df]/50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-3 text-sm font-medium text-text-secondary hover:-translate-y-0.5 hover:border-[#a9e7df]/30 hover:bg-white/[0.05] hover:text-text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a9e7df]/30;
+  }
+
+  .input-shell {
+    @apply flex items-center gap-3 rounded-2xl border border-white/10 bg-[#0a0f1a] px-4 py-3.5 text-text-primary shadow-inner shadow-black/10 focus-within:border-[#a9e7df]/40 focus-within:bg-[#0d1320];
+  }
+
+  .page-hero {
+    @apply relative border-b border-white/5 py-12 md:py-16;
+  }
+
+  .hero-title {
+    @apply max-w-[11ch] text-4xl font-semibold leading-[1.02] tracking-tight text-text-primary sm:text-5xl md:text-6xl;
+  }
+
+  .hero-copy {
+    @apply max-w-2xl text-[1.02rem] leading-8 text-text-secondary;
+  }
+
+  .soft-stat {
+    @apply rounded-[24px] border border-white/10 bg-white/[0.03] px-4 py-4;
+  }
+}
